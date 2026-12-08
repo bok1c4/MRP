@@ -1,4 +1,10 @@
-# Odoo 17 Development Setup
+# MRP
+
+Desk-ordering MRP/ERP built on Odoo 17. Python, PostgreSQL, Docker.
+
+`backend` · `Odoo 17` `Python` `PostgreSQL` · [bok1c4.com](https://bok1c4.com/#work)
+
+## Odoo 17 Development Setup
 
 This project uses Odoo 17 with a PostgreSQL database and Docker for development.
 
